@@ -1,0 +1,34 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(claude plugin:*)",
+      "Bash(bash --version)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(unzip -p \"Achacoso Narvin Resume 2026.docx\" word/document.xml)",
+      "WebFetch(domain:www.convex.dev)",
+      "Bash(curl -sL \"https://www.convex.dev/_next/static/media/logoColor.167xlrvlsjp8k.svg\")",
+      "WebFetch(domain:tanstack.com)",
+      "Bash(curl:*)",
+      "WebSearch",
+      "Bash(ls -la *.svg)",
+      "WebFetch(domain:docs.devart.com)",
+      "WebFetch(domain:www.svgrepo.com)",
+      "Bash(npx vite:*)",
+      "Read(//c/Users/Admin/Downloads/**)",
+      "Bash(ffmpeg -version)",
+      "Bash(where ffmpeg:*)",
+      "Bash(ffmpeg.exe -version)",
+      "Bash(\"C:/Program Files/ffmpeg/bin/ffmpeg.exe\" -version)",
+      "Bash(winget install:*)",
+      "Bash(export PATH=\"$PATH:/c/Users/Admin/AppData/Local/Microsoft/WinGet/Links:/c/Program Files/Gyan.FFmpeg\")",
+      "Read(//c/Program Files/**)",
+      "Read(//c/Users/Admin/AppData/Local/Microsoft/WinGet/Packages//**)",
+      "Bash(FFMPEG=\"/c/Users/Admin/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/ffmpeg.exe\")",
+      "Bash(FFPROBE=\"/c/Users/Admin/AppData/Local/Microsoft/WinGet/Packages/Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe/ffmpeg-8.1-full_build/bin/ffprobe.exe\")",
+      "Bash(\"$FFPROBE\" -v error -select_streams v:0 -show_entries stream=width,height,r_frame_rate,nb_frames,duration -of default=noprint_wrappers=1 \"C:/Users/Admin/Downloads/Untitled_In_a_futuristic_digital_style_lines_of_code_NlMLBbIb.mp4\")",
+      "Bash(cp /tmp/17bc09b9-92be-422d-9944-6c2c23b6119c.tmp /tmp/profile_src.jpg)",
+      "Bash(\"$FFMPEG\" -y -i /tmp/profile_src.jpg -vf \"crop=1400:1400:70:200,scale=512:512\" -quality 85 \"C:/Users/Admin/Documents/1 Narvs Documents/Freelancing/Dev-test-Portfolio/public/profile.webp\")"
+    ]
+  }
+}

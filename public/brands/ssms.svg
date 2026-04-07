@@ -1,0 +1,26 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ssmsg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0078D4"/>
+      <stop offset="1" stop-color="#50E6FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="url(#ssmsg)"/>
+  <ellipse cx="26" cy="20" rx="12" ry="4" fill="none" stroke="#fff" stroke-width="2.2"/>
+  <path d="M14 20 V32 Q14 36 26 36 Q38 36 38 32 V20" fill="none" stroke="#fff" stroke-width="2.2"/>
+  <path d="M14 32 V44 Q14 48 26 48 Q38 48 38 44 V32" fill="none" stroke="#fff" stroke-width="2.2"/>
+  <g transform="translate(44 42)">
+    <circle r="8" fill="#fff"/>
+    <circle r="3" fill="url(#ssmsg)"/>
+    <g stroke="url(#ssmsg)" stroke-width="2.5" stroke-linecap="round">
+      <line x1="0" y1="-8" x2="0" y2="-5"/>
+      <line x1="0" y1="5" x2="0" y2="8"/>
+      <line x1="-8" y1="0" x2="-5" y2="0"/>
+      <line x1="5" y1="0" x2="8" y2="0"/>
+      <line x1="-5.7" y1="-5.7" x2="-3.5" y2="-3.5"/>
+      <line x1="3.5" y1="3.5" x2="5.7" y2="5.7"/>
+      <line x1="-5.7" y1="5.7" x2="-3.5" y2="3.5"/>
+      <line x1="3.5" y1="-3.5" x2="5.7" y2="-5.7"/>
+    </g>
+  </g>
+</svg>
