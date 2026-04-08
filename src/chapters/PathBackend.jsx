@@ -1,22 +1,24 @@
 import { motion } from 'framer-motion'
 import ChapterShell from '../components/ChapterShell.jsx'
 import Reveal from '../components/Reveal.jsx'
-import { TechIcon } from '../lib/techIcons.jsx'
+import { ProjectShowcase } from '../components/ui/project-showcase.jsx'
 
 const projects = [
   {
-    name: 'Videoke Reservation & Printshop POS',
+    title: 'Videoke Reservation & Printshop POS',
     year: '2024',
     stack: ['C# WinForms', 'MS SQL', 'GunaUI2'],
-    blurb: 'Reservation and point-of-sale system for videoke rentals and print services. Time-slot booking, check-in/out tracking, and POS for photocopying, printing & binding.',
-    href: 'https://drive.google.com/drive/folders/1ipmpFv8fVWFzZcg4XOax-QAKWH26r3BO?usp=sharing',
+    description: 'Reservation and point-of-sale system for videoke rentals and print services. Time-slot booking, check-in/out tracking, and POS for photocopying, printing & binding.',
+    link: 'https://drive.google.com/drive/folders/1ipmpFv8fVWFzZcg4XOax-QAKWH26r3BO?usp=sharing',
+    image: '/printshop.jpg',
   },
   {
-    name: 'Asset Inventory & Employee Monitoring',
+    title: 'Asset Inventory & Employee Monitoring',
     year: '2024',
     stack: ['C# WinForms', 'MS SQL'],
-    blurb: 'Desktop system for managing company assets and tracking employee accountability. Asset catalogs, serial-number tracking, and condition monitoring with repair alerts.',
-    href: 'https://drive.google.com/drive/folders/1PiglmwHzbUufFJvl_1uXyFzs-bnZu4uY?usp=sharing',
+    description: 'Desktop system for managing company assets and tracking employee accountability. Asset catalogs, serial-number tracking, and condition monitoring with repair alerts.',
+    link: 'https://drive.google.com/drive/folders/1PiglmwHzbUufFJvl_1uXyFzs-bnZu4uY?usp=sharing',
+    image: '/cmv-inventory.jpg',
   },
 ]
 
@@ -61,34 +63,9 @@ export default function PathBackend() {
         </div>
       </Reveal>
 
-      <div className="grid md:grid-cols-2 gap-6">
-        {projects.map((p, i) => (
-          <Reveal key={p.name} delay={i * 0.12}>
-            <div className="shimmer-border h-full rounded-2xl group">
-            <motion.a
-              href={p.href}
-              target="_blank"
-              rel="noreferrer"
-              whileHover={{ y: -10 }}
-              className="glass p-6 h-full hover:glow-violet cursor-pointer block relative"
-            >
-              <div className="font-mono text-xs text-neon-violet mb-3">// {p.year}</div>
-              <h3 className="text-xl font-semibold mb-2">{p.name}</h3>
-              <p className="text-white/60 text-sm mb-4">{p.blurb}</p>
-              <div className="flex flex-wrap gap-2 mb-4">
-                {p.stack.map((s) => (
-                  <span key={s} className="inline-flex items-center gap-1.5 text-xs font-mono px-2 py-1 rounded bg-white/5 text-neon-violet">
-                    <TechIcon name={s} size={12} />
-                    {s}
-                  </span>
-                ))}
-              </div>
-              <p className="font-mono text-xs text-neon-violet tracking-widest">→ VIEW PROJECT</p>
-            </motion.a>
-            </div>
-          </Reveal>
-        ))}
-      </div>
+      <Reveal delay={0.4}>
+        <ProjectShowcase projects={projects} heading="Selected Backend Work" accent="violet" />
+      </Reveal>
     </ChapterShell>
   )
 }

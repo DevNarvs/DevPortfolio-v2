@@ -5,6 +5,13 @@
 html { scroll-behavior: smooth; }
 body { overflow-x: hidden; }
 
+/* ProjectShowcase orbital ring rotation. CSS-based (not framer-motion) so it
+   survives the per-frame re-renders triggered by the cursor-smoothing effect. */
+@keyframes showcase-orbit {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
 
 /* Custom scrollbar */
 ::-webkit-scrollbar { width: 8px; }

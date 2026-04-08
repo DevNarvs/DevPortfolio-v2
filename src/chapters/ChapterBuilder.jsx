@@ -1,13 +1,52 @@
 import { motion } from 'framer-motion'
 import ChapterShell from '../components/ChapterShell.jsx'
 import Reveal from '../components/Reveal.jsx'
-import { TechIcon } from '../lib/techIcons.jsx'
+import { ProjectShowcase } from '../components/ui/project-showcase.jsx'
 
 const metrics = [
   { value: '4+',  label: 'Projects shipped' },
   { value: '8+',  label: 'Technologies' },
   { value: '2yr', label: 'Professional XP' },
   { value: '∞',   label: 'Bugs squashed' },
+]
+
+// All shipped work — desktop and web on one timeline. This is the convergence
+// the chapter promises: "desktop systems and modern web apps stop being separate
+// worlds." Ordered newest → oldest so the most recent work greets the eye.
+const allProjects = [
+  {
+    title: 'Kahidlaw Youth — Community Platform & Esports Hub',
+    year: '2026',
+    description:
+      'Full-stack community + esports tournament platform. Real-time brackets, score tracking, check-in management, stream embeds, and an admin-editable CMS for every public section.',
+    link: 'https://kahidlaw-youth.vercel.app/',
+    image: '/kahidlaw.png',
+    stack: ['React 18', 'TypeScript', 'Vite', 'Convex', 'TanStack', 'TailwindCSS', 'ShadCN', 'Framer', 'Recharts'],
+  },
+  {
+    title: 'SK CMS',
+    year: '2025',
+    description: 'Production CMS with role-based auth, modular form editors, file uploads, and Row Level Security — built for organization-driven content management.',
+    link: 'https://skcms.vercel.app/',
+    image: '/sk-cms.png',
+    stack: ['Next.js', 'TypeScript', 'Supabase', 'PostgreSQL', 'ShadCN', 'TailwindCSS'],
+  },
+  {
+    title: 'Videoke Reservation & Printshop POS',
+    year: '2024',
+    description: 'Desktop reservation + point-of-sale system for videoke rentals and print services. Time-slot booking, check-in/out tracking, and POS for photocopying, printing & binding.',
+    link: 'https://drive.google.com/drive/folders/1ipmpFv8fVWFzZcg4XOax-QAKWH26r3BO?usp=sharing',
+    image: '/printshop.jpg',
+    stack: ['C# WinForms', 'MS SQL', 'GunaUI2'],
+  },
+  {
+    title: 'Asset Inventory & Employee Monitoring',
+    year: '2024',
+    description: 'Desktop system for managing company assets and tracking employee accountability. Asset catalogs, serial-number tracking, and condition monitoring with repair alerts.',
+    link: 'https://drive.google.com/drive/folders/1PiglmwHzbUufFJvl_1uXyFzs-bnZu4uY?usp=sharing',
+    image: '/cmv-inventory.jpg',
+    stack: ['C# WinForms', 'MS SQL'],
+  },
 ]
 
 export default function ChapterBuilder() {
@@ -32,32 +71,10 @@ export default function ChapterBuilder() {
       </div>
 
       <Reveal delay={0.3}>
-        <a
-          href="https://kahidlaw-youth.vercel.app/"
-          target="_blank"
-          rel="noreferrer"
-          className="glass shimmer-border shine p-8 block hover:bg-white/10 transition group"
-        >
-          <p className="font-mono text-xs tracking-widest text-neon-cyan mb-4">FEATURED · FULL-STACK · 2026</p>
-          <h3 className="text-3xl font-bold mb-3 group-hover:text-gradient transition">
-            Kahidlaw Youth — Community Platform & Esports Hub
-          </h3>
-          <p className="text-white/70 mb-6 max-w-3xl">
-            A comprehensive web application serving as both a public-facing organization
-            site and a full-featured esports tournament management platform. Real-time
-            brackets, score tracking, check-in management, stream embeds, and an
-            admin-editable CMS for every section of the site.
-          </p>
-          <div className="flex gap-3 flex-wrap mb-4">
-            {['React 18', 'TypeScript', 'Vite', 'Convex', 'TanStack', 'TailwindCSS', 'ShadCN', 'Framer', 'Recharts'].map((s) => (
-              <span key={s} className="inline-flex items-center gap-2 text-xs font-mono px-3 py-1 rounded-full bg-white/5 border border-white/10">
-                <TechIcon name={s} size={14} />
-                {s}
-              </span>
-            ))}
-          </div>
-          <p className="font-mono text-xs text-neon-cyan tracking-widest">→ kahidlaw-youth.vercel.app</p>
-        </a>
+        <p className="font-mono text-xs tracking-widest text-neon-cyan mb-4 text-center">
+          THE CONVERGENCE · DESKTOP + WEB · ONE TIMELINE
+        </p>
+        <ProjectShowcase projects={allProjects} heading="Everything Shipped" accent="cyan" />
       </Reveal>
     </ChapterShell>
   )
