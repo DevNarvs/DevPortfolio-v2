@@ -166,7 +166,7 @@ export default function QuickView({ onStoryMode }) {
               ✉ Email Me
             </motion.a>
             <motion.a
-              href="/Narvin-Achacoso-Resume.docx"
+              href="/Narvin-Achacoso-Resume.pdf"
               download
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.97 }}

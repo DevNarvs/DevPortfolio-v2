@@ -110,7 +110,7 @@ export default function ChapterFuture({ onReplay }) {
 
               <div className="space-y-3 mt-auto">
                 <a
-                  href="/Narvin-Achacoso-Resume.docx"
+                  href="/Narvin-Achacoso-Resume.pdf"
                   download
                   className="block text-center w-full glass py-3 text-sm font-mono tracking-widest hover:bg-white/10 transition"
                 >
